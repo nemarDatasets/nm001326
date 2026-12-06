@@ -1,0 +1,29 @@
+{
+  "TaskName": "Resting State Pharmaco-MEG",
+  "Manufacturer": "CTF",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1200.0,
+  "SoftwareFilters": {
+    "SpatialCompensation": {
+      "GradientOrder": 0
+    }
+  },
+  "RecordingDuration": 600.0,
+  "RecordingType": "continuous",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": false,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 271,
+  "MEGREFChannelCount": 0,
+  "ContinuousHeadLocalization": false,
+  "HeadCoilFrequency": [],
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Resting-state whole-head CTF MEG recording during active perampanel: Oral AMPA receptor antagonist perampanel (6 mg) vs. placebo crossover (Routley et al., 2017); re-analysed in Muthukumaraswamy & Liley (2018).",
+  "ManufacturersModelName": "CTF-275",
+  "InstitutionName": "Cardiff University Brain Research Imaging Centre (CUBRIC), Cardiff University, UK"
+}

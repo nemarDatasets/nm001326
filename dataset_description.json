@@ -1,0 +1,28 @@
+{
+  "Name": "PharmacoMEG 1/f data (Muthukumaraswamy et al., 2018)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Suresh D. Muthukumaraswamy",
+    "David T. J. Liley"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "Version": "1.0.0",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuroimage.2018.06.068"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.7910/DVN/9Q1SKM",
+      "DOI": "10.7910/DVN/9Q1SKM"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

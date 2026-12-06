@@ -1,0 +1,20 @@
+{
+  "study_cohort": {
+    "Description": "Pharmacological crossover MEG sub-study in Muthukumaraswamy & Liley (2018)",
+    "Levels": {
+      "ketamine": "Intravenous ketamine crossover cohort (n=18; Muthukumaraswamy et al., 2015)",
+      "lsd": "Intravenous LSD crossover cohort (n=15; Carhart-Harris et al., 2016)",
+      "perampanel": "Oral perampanel crossover cohort (n=20; Routley et al., 2017)",
+      "tiagabine": "Oral tiagabine crossover cohort (n=15; Nutt et al., 2015)"
+    }
+  },
+  "drug_regimen": {
+    "Description": "Upstream PharmacoMEG cohort prefix",
+    "Levels": {
+      "KET": "Ketamine vs. placebo",
+      "LSD": "LSD vs. placebo",
+      "PMP": "Perampanel vs. placebo",
+      "TGB": "Tiagabine vs. placebo"
+    }
+  }
+}
