@@ -1,10 +1,45 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "PharmacoMEG 1/f data (Muthukumaraswamy et al., 2018)",
+  "description": "Resting-state whole-head 275-channel CTF magnetoencephalography recordings from 68 healthy volunteers in four pharmaco-MEG crossover studies (ketamine, LSD, perampanel, tiagabine), each with paired active-drug and placebo sessions. The dataset supports analysis of 1/f electrophysiological spectra in resting and drug-induced states. It is a BIDS conversion of the sensor-space FieldTrip recordings deposited in Harvard Dataverse.",
+  "methods_description": "Resting-state MEG was recorded with a CTF 275-channel radial gradiometer system at 1200 Hz (0-300 Hz hardware bandpass, synthetic third-order gradiometers). Each participant completed drug and placebo sessions in a crossover design. Upstream FieldTrip .mat files were cleaned of gross artifacts and cardiac/ocular components, then converted to header-anonymized BIDS .fif files.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Suresh D. Muthukumaraswamy": {},
     "David T. J. Liley": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "pharmacology"
+    },
+    {
+      "term": "1/f spectra"
+    },
+    {
+      "term": "Ketamine",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007649"
+    },
+    {
+      "term": "Lysergic Acid Diethylamide",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008238"
+    },
+    {
+      "term": "tiagabine"
+    },
+    {
+      "term": "perampanel"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/9Q1SKM",
@@ -47,14 +82,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "PharmacoMEG 1/f data (Muthukumaraswamy et al., 2018)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
     "163 GB (138 files)"
   ],
@@ -65,46 +97,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "Resting-state whole-head CTF 275-channel magnetoencephalography (MEG) recordings from 68 healthy volunteers in placebo-controlled crossover pharmaco-MEG studies of ketamine, LSD, perampanel, and tiagabine. The data comprise 136 paired drug and placebo sessions, converted to BIDS from FieldTrip .mat files originally deposited on Harvard Dataverse. They were used to examine 1/f spectral properties in resting and drug-induced states.",
-  "methods_description": "Resting-state MEG was recorded with a CTF 275-channel radial gradiometer system at 1200 Hz (0-300 Hz hardware bandpass, synthetic third-order gradiometers). Each participant completed an active-drug and a placebo session. Upstream data were cleaned of gross artifacts and cardiac/ocular components in FieldTrip, then converted to header-anonymized BIDS .fif files with deterministic cohort-indexed subject identifiers.",
-  "keywords": [
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "pharmacology"
-    },
-    {
-      "term": "neuropharmacology"
-    },
-    {
-      "term": "power spectrum"
-    },
-    {
-      "term": "1/f spectrum"
-    },
-    {
-      "term": "ketamine"
-    },
-    {
-      "term": "LSD"
-    },
-    {
-      "term": "perampanel"
-    },
-    {
-      "term": "tiagabine"
-    },
-    {
-      "term": "placebo-controlled crossover"
-    }
-  ],
-  "source_hash": "ea76f53b337c7127a6f433cef7d82fafb2fcfacc293c41043e0a0297cb253924"
+  "source_hash": "32ba8a3954b349a3d85236ba201b46afca441d4c030593f45f28b345b591d97c"
 }
