@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PharmacoMEG 1/f data (Muthukumaraswamy et al., 2018)",
-  "description": "Resting-state whole-head 275-channel CTF magnetoencephalography recordings from 68 healthy volunteers in four pharmaco-MEG crossover studies (ketamine, LSD, perampanel, tiagabine), each with paired active-drug and placebo sessions. The dataset supports analysis of 1/f electrophysiological spectra in resting and drug-induced states. It is a BIDS conversion of the sensor-space FieldTrip recordings deposited in Harvard Dataverse.",
-  "methods_description": "Resting-state MEG was recorded with a CTF 275-channel radial gradiometer system at 1200 Hz (0-300 Hz hardware bandpass, synthetic third-order gradiometers). Each participant completed drug and placebo sessions in a crossover design. Upstream FieldTrip .mat files were cleaned of gross artifacts and cardiac/ocular components, then converted to header-anonymized BIDS .fif files.",
+  "description": "Resting-state whole-head CTF MEG recordings from 68 healthy volunteers across four pharmaco-MEG crossover studies (ketamine, LSD, perampanel, tiagabine). Each participant has paired active-drug and placebo sessions, giving 136 recordings of continuous data sampled at 1200 Hz. The data were converted to BIDS from FieldTrip structures originally released for an analysis of 1/f electrophysiological spectra under drug-induced states.",
+  "methods_description": "Continuous resting-state MEG was recorded on a 272-channel-class CTF system at 1200 Hz (271-273 channels per recording). The upstream data were cleaned of gross artifacts and cardiac/ocular components in FieldTrip. They were then converted to header-anonymized BIDS-MEG .fif files with MNE-BIDS, with a drug and a placebo session per participant.",
   "license": "CC0-1.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Suresh D. Muthukumaraswamy": {},
     "David T. J. Liley": {}
@@ -15,10 +15,10 @@
       "term": "MEG"
     },
     {
-      "term": "resting state"
+      "term": "pharmaco-MEG"
     },
     {
-      "term": "pharmacology"
+      "term": "resting state"
     },
     {
       "term": "1/f spectra"
@@ -34,10 +34,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008238"
     },
     {
-      "term": "tiagabine"
-    },
-    {
-      "term": "perampanel"
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     }
   ],
   "related_identifiers": [
@@ -67,17 +66,17 @@
       "relation_type": "References"
     },
     {
-      "identifier": "10.1523/JNEUROSCI.0600-15.2015",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
       "identifier": "10.1177/0269881117736915",
       "identifier_type": "DOI",
       "relation_type": "References"
     },
     {
       "identifier": "10.1073/pnas.1518377113",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1523/JNEUROSCI.0903-15.2015",
       "identifier_type": "DOI",
       "relation_type": "References"
     }
@@ -97,5 +96,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "32ba8a3954b349a3d85236ba201b46afca441d4c030593f45f28b345b591d97c"
+  "source_hash": "206b5573f9c1759def4ac93526d3dc3d049283e8873a8dc1bb893cc9b2d6d9a4"
 }
