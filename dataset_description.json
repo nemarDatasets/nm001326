@@ -32,5 +32,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "All four primary pharmaco-MEG studies combined in Muthukumaraswamy & Liley (2018, doi:10.1016/j.neuroimage.2018.06.068) obtained human ethics approval and informed consent: tiagabine (Nutt et al., 2015, doi:10.1016/j.neuropharm.2014.08.017) and perampanel (Routley et al., 2017, doi:10.1177/0269881117736915, PMC5987991: 'All procedures were approved by the UK National Research Ethics Service (South East Wales)'); LSD (Carhart-Harris et al., 2016, doi:10.1073/pnas.1518377113, PMC4855588: 'This study was approved by the National Research Ethics Service committee London-West London'); and ketamine (Muthukumaraswamy et al., 2015, doi:10.1523/JNEUROSCI.0903-15.2015, approved by a UK National Health Service research ethics committee)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001326"
 }
