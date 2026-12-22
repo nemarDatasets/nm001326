@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `PharmacoMEG 1/f data (Muthukumaraswamy & Liley, 2018)`.
+Automated signal quality and feasibility summary for `PharmacoMEG 1/f data (Muthukumaraswamy et al., 2018)`.
 
 - **QC Status**: PASSED
 - **Modality**: MEG

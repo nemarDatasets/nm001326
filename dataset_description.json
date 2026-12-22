@@ -14,7 +14,7 @@
       "CodeURL": "https://mne.tools/mne-bids/"
     }
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.neuroimage.2018.06.068",
     "https://doi.org/10.1016/j.neuropharm.2014.08.017",
