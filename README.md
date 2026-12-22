@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001326-blue)](https://doi.org/10.82901/nemar.nm001326)
+
 # PharmacoMEG 1/f data (Muthukumaraswamy et al., 2018)
 
 ## Overview
